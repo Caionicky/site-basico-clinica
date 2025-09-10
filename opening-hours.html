@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horários</title>
+    <link rel="stylesheet" href="base.css">
+    <style>
+        #titulo {
+            padding: 10px;
+        }
+
+        #titulo span {
+            font-size: 1rem;
+            color: gray;
+            font-weight: normal;
+            padding: 5px;
+        }
+
+        table tbody tr:nth-child(even) td {
+            background-color: #ced1d1;
+        }
+
+        table tfoot td{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Sobre a Clínica</a></li>
+                <li><a href="opening-hours.html">Horário de Atendimento</a></li>
+                <li><a href="contact.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="https://img.freepik.com/vetores-gratis/simbolo-medico-e-farmaceutico-desenhado-a-mao_23-2149502315.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="Clinica Evoluto" title="Início" width="100px" height="100px">
+
+                <h1 id="titulo">Clínica Evoluto <br> <span>Horários de Atendimento</span></h1>
+            </div>
+
+            <div class="content">
+                <!-- Aqui vai o seu conteúdo -->
+                <table border="solid 1px black" cellpadding="5" cellspacing="0" width="400">
+                    <thead>
+                        <tr>
+                            <th>Serviços</th>
+                            <th>Segunda à Sexta</th>
+                            <th>Sábados</th>
+                            <th>Feriados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Clínica Geral</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>Psicologia</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>Pediatria</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 18h</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>Oftamologia</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 18h</td>
+                            <td>-</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4"><b>Sujeito a mudanças da Clínica</b></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Clínica Evoluto. Todos os direitos reservados.</p>
+                <!-- Aqui vai o seu rodapé -->
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

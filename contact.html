@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="base.css">
+    <style>
+        #titulo {
+            padding: 10px;
+        }
+
+        #titulo span {
+            font-size: 1rem;
+            color: gray;
+            font-weight: normal;
+            padding: 5px;
+        }
+
+        label {
+            display: inline-block;
+            padding-right: 5px;
+            margin: 5px;
+        }
+
+        fieldset {
+            /* margin: 15px 0; */
+            border-radius: 10px;
+            border-color: darkolivegreen;
+        }
+
+        #personal-data{
+            border-bottom: 0;
+            border-radius: 10px 10px 0 0 ;
+        }
+
+        #message{
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Sobre a Clínica</a></li>
+                <li><a href="opening-hours.html">Horário de Atendimento</a></li>
+                <li><a href="contact.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="https://img.freepik.com/fotos-premium/simbolo-de-caduceu-medico-vermelho-sobre-um-fundo-branco-renderizacao-3d_476612-15069.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="Clinica Evoluto" title="Início" width="100px" height="100px">
+
+                <h1 id="titulo">Clínica Evoluto <br> <span>Contato</span></h1>
+            </div>
+
+            <div class="content">
+                <h2>Contato</h2>
+
+                <p><strong>Telefone:</strong> <a href="tel:+552135550123">(21) 3555-0123</a></p>
+
+                <address>
+                    <strong>Endereço:</strong><br>
+                    Rua Ibiporã, 22 — Cangulo<br>
+                    Duque de Caxias, Rio de Janeiro — RJ, 25220-420
+                </address>
+
+                <h3>Localização</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d230.06098821077217!2d-43.23821174971678!3d-22.691944358175853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1757539495793!5m2!1spt-BR!2sbr"
+                    width="500" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                <h3>Envie uma mensagem</h3>
+                <form name="contato" method="post">
+                    <fieldset id="personal-data">
+                        <legend>Dados Pessoais</legend>
+
+                        <label>Nome: </label><input type="text">
+                        <label>Sobrenome: </label><input type="text"><br>
+                        <label>E-mail: </label><input type="text">
+                        <label>Número de Telefone: </label><input type="tel">
+                    </fieldset>
+                    <fieldset id="message">
+                        <legend>Mensagem</legend>
+
+                        <label>Assunto: </label> <input type="text" name="assunto" /><br>
+                        <label>Mensagem: </label><br>
+                        <textarea name="mensagem" id="" rows="10" cols="100" maxlength="1000"
+                            placeholder="Digite sua mensagem (máx. 1000 caracteres)"></textarea>
+                    </fieldset>
+                    <button type="reset">Limpar</button>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Clínica Evoluto. Todos os direitos reservados.</p>
+                <!-- Aqui vai o seu rodapé -->
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
